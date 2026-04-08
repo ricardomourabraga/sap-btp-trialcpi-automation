@@ -1,0 +1,23 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# Credenciais e estado local
+config/
+*.env
+state.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Colab
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
